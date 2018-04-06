@@ -1126,7 +1126,7 @@
 | 0187
 | carrier
 | Cutscene
-| "''[[Sky Chase Act 1]] cutscene audio; with sound effects and voices'':<br />Eggman: "Time for a little power play of my own...Egg Cannon ready...FIRE!"<br />Tails: "Augh; we're hit!"<br />Sonic: "Yeah! Woaaaaaah!"
+| Sky Chase Act 1 cutscene audio; with sound effects and voices'':<br />Eggman: "Time for a little power play of my own...Egg Cannon ready...FIRE!"<br />Tails: "Augh; we're hit!"<br />Sonic: "Yeah! Woaaaaaah!"
 | 
 |-
 | 0188
