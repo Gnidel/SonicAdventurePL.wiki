@@ -2,4 +2,4 @@
 
 [Stan tłumaczenia tekstu](stantekstu)
 
-[Stan tłumaczenia głosów](glosy)
+Stan tłumaczenia audio: [Część 1](glosy) [Część 2](glosy2)
