@@ -7,8 +7,6 @@
 * Amy - 0/249
 * Big - 0/217
 * Eggman - 0/270
-* Cutscene - 0/2
-* Metal Sonic - 0/5
 * Pachacamac - 0/11
 * Chant (tłum) - 0/1
 * Egg Carrier intercom - 0/11
