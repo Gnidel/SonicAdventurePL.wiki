@@ -1,4 +1,4 @@
-{|class="table"
+{|class="wikitable sortable"
 ! File (.wma)||File (.adx)||Character||Contents||Notes
 |-
 | 0000
