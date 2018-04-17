@@ -3,5 +3,5 @@
 * Gamma - 0/23
 * Knuckles - 0/30
 * Last - 0/14
-* Sonic - 0/40
+* Sonic - 10/40
 * Tails - 0/30
