@@ -6,6 +6,7 @@ Cutscene Text
 * Last - 0/14
 * **Sonic - 40/40**
 * Tails - 0/30
+
 55/173 (31%)
 
 Messages:
