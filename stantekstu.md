@@ -1,4 +1,4 @@
-Cutscene Text
+# Cutscene Text
 * Amy - 0/21
 * **Big - 15/15**
 * Gamma - 0/23
@@ -9,10 +9,10 @@ Cutscene Text
 
 55/173 (31%)
 
-Messages:
+# Messages:
 3/17 (17%)
 
-Recaps:
+# Recaps:
 * Amy - 0/20
 * Big - 0/20
 * Gamma - 0/20
@@ -23,4 +23,5 @@ Recaps:
 
 0/141 (0%)
 
-Stan tłumaczenia:  16%
+# Stan tłumaczenia:
+16%
