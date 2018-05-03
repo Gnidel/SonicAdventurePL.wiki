@@ -6,9 +6,10 @@ Cutscene Text
 * Last - 0/14
 * **Sonic - 40/40**
 * Tails - 0/30
+55/173 (31%)
 
 Messages:
-3/17
+3/17 (17%)
 
 Recaps:
 * Amy - 0/20
@@ -18,3 +19,7 @@ Recaps:
 * Last - 0/20
 * Sonic - 0/21
 * Tails - 0/20
+
+0/141 (0%)
+
+Stan tłumaczenia:  16%
