@@ -1,10 +1,10 @@
 Cutscene Text
 * Amy - 0/21
-* Big - 15/15
+* **Big - 15/15**
 * Gamma - 0/23
 * Knuckles - 0/30
 * Last - 0/14
-* Sonic - 40/40
+* **Sonic - 40/40**
 * Tails - 0/30
 
 Messages:
